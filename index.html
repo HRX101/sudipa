@@ -145,12 +145,14 @@
     background:linear-gradient(180deg,rgba(42,33,66,0) 0%,#3a2d55 46%,#251e3d 100%);
   }
   .ground::before{
-    content:"";position:absolute;left:-4%;bottom:44px;width:62%;height:110px;background:#4a3a67;
-    clip-path:polygon(0 100%,0 58%,7% 58%,7% 44%,16% 44%,16% 54%,27% 54%,27% 36%,40% 36%,40% 50%,52% 50%,52% 60%,64% 60%,64% 46%,76% 46%,76% 56%,88% 56%,88% 42%,100% 42%,100% 100%);
+    content:"";position:absolute;left:-4%;bottom:44px;width:64%;height:124px;
+    background:linear-gradient(180deg,#6a5689 0%,#4a3a67 46%,#3a2d55 100%);
+    clip-path:polygon(0 100%,0 74%,7% 64%,13% 68%,21% 46%,28% 58%,36% 40%,45% 56%,53% 50%,61% 66%,70% 54%,78% 70%,87% 58%,94% 68%,100% 60%,100% 100%);
   }
   .ground::after{
-    content:"";position:absolute;right:-6%;bottom:30px;width:58%;height:140px;background:#40325c;
-    clip-path:polygon(0 100%,0 46%,9% 46%,9% 58%,20% 58%,20% 40%,33% 40%,33% 52%,45% 52%,45% 62%,58% 62%,58% 44%,70% 44%,70% 54%,82% 54%,82% 38%,92% 38%,92% 52%,100% 52%,100% 100%);
+    content:"";position:absolute;right:-6%;bottom:30px;width:60%;height:154px;
+    background:linear-gradient(180deg,#4d3d69 0%,#40325c 55%,#2e2548 100%);
+    clip-path:polygon(0 100%,0 68%,8% 58%,16% 66%,25% 44%,33% 60%,42% 52%,51% 70%,60% 56%,69% 72%,78% 58%,86% 68%,94% 54%,100% 64%,100% 100%);
   }
   .daisy-stage{
     position:absolute;left:50%;bottom:26px;z-index:4;width:clamp(96px,23vw,132px);
@@ -441,6 +443,12 @@
   .closing .fireflies{inset:auto 0 0 0;height:75%;z-index:1}
   .closing .hearts{inset:auto 0 0 0;height:70%;z-index:1}
   .closing .petals{inset:0;z-index:1}
+  .closing::before{
+    content:"";position:absolute;left:-4%;right:-4%;bottom:0;height:200px;z-index:1;
+    pointer-events:none;
+    background:linear-gradient(180deg,#3a3057 0%,#241e3d 62%,#151127 100%);
+    clip-path:polygon(0 100%,0 66%,7% 54%,14% 64%,22% 42%,30% 58%,38% 48%,47% 68%,55% 54%,63% 72%,71% 56%,80% 66%,88% 50%,95% 62%,100% 56%,100% 100%);
+  }
 
   /* ---------------- music + toast ---------------- */
   .music-btn{
@@ -665,7 +673,7 @@
         </p>
         <p class="signoff">— always here, no rush</p>
         <p class="ps">p.s. no reply needed. just wanted you to know.</p>
-        <p class="signature">- [Your name]</p>
+        <p class="signature">- Hrithik Paul (the idiot)</p>
       </div>
     </div>
   </section>
